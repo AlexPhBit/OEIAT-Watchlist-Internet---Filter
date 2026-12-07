@@ -1048,6 +1048,8 @@
 ||alpen-malerbetrieb.de^
 ||alpen-schlaf.com^
 ||alpen-vest.com^
+||alpenberg.at^
+||alpenbergkredit.at^
 ||alpenbestsattel.com^
 ||alpenfaser.de^
 ||alpenfluss.at^
@@ -18140,7 +18142,6 @@
 ||kanuonlineshop.com^
 ||kanvada.com^
 ||kanziii.net^
-||kanzlei-baldtschun.net^
 ||kanzlei-coga.de^
 ||kanzlei-dahlmanns-witten.de^
 ||kanzlei-focken.de^
@@ -25857,6 +25858,8 @@
 ||ortovoxs.at^
 ||ortovoxs.de^
 ||ortovoxsport.com^
+||ortsale-eu.com^
+||orvethatm.com^
 ||orvynwien.com^
 ||orykas.de^
 ||oryzom.de^
@@ -27192,7 +27195,7 @@
 ||playful-design.com^
 ||playfuldisguise.com^
 ||playfulkidzstore.com^
-||playfulx.com^
+||playmobil-online.shop^
 ||playmobilspielzeug.com^
 ||playstation-boomer.myshopify.com^
 ||playstation-de.com^
@@ -29380,6 +29383,8 @@
 ||rigginghardwareshop.com^
 ||rightie.xyz^
 ||rigmorkarlsen.com^
+||rigox.de^
+||rihhlkuk.shop^
 ||rihilozavoradvisorynet.digital^
 ||riiokya.shop^
 ||rikoltoy.com^
@@ -34986,6 +34991,8 @@
 ||tierbsedarfwienhub.shop^
 ||tiere.at^
 ||tierfriedhof-kamps.de^
+||tiergeschenk.com^
+||tiergurt.com^
 ||tierhandlungszuchter.com^
 ||tierheimweisz.com^
 ||tierleckerli.com^
