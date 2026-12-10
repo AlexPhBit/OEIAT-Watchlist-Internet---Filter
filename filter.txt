@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-08T16:47:49.789957+00:00
+! Generated: 2026-12-10T05:48:44.924158+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -2643,6 +2643,7 @@
 ||azkastores.com^
 ||aztitanium.com^
 ||aztradeoption.com^
+||aztrucksnegoce.com^
 ||azuremodule.com^
 ||azurra-moda.de^
 ||azzunto.de^
@@ -3923,7 +3924,6 @@
 ||bikebaustein.de^
 ||bikebegeistert.com^
 ||bikebitsde.com^
-||bikeblitz.de^
 ||bikeboxstore.com^
 ||bikeboys-onlineshop.de^
 ||bikeboys-onlineshop.net^
@@ -4068,6 +4068,7 @@
 ||bimbinomio.com^
 ||bimeritas-deutschland.de^
 ||bimlola.shop^
+||bimox.shop^
 ||bimxve.life^
 ||binancer.farm^
 ||bindado.de^
@@ -4086,6 +4087,7 @@
 ||bio-apode.com^
 ||bio-brennholz.de^
 ||bio-epelletgmbh.de^
+||bio-holzpellet.at^
 ||bio-stefano.shop^
 ||bio-viertel.at^
 ||bioaestheticshop.com^
@@ -4527,6 +4529,7 @@
 ||bohemianmamade.shop^
 ||bohmischesglas.com^
 ||bohnengold.com^
+||bohnenhaus.com^
 ||boho-and-chic.de^
 ||boho-lust.de^
 ||boinnew.cc^
@@ -4867,6 +4870,7 @@
 ||brennholzhoffmich.com^
 ||brennholzkaufende.shop^
 ||brennholzkiefer.com^
+||brennholzkorber.com^
 ||brennholzmeister.de^
 ||brennholzmichalhoff.com^
 ||brennholzorgler.at^
@@ -5500,6 +5504,7 @@
 ||campingangebote-de.com^
 ||campingboxfrdepot.com^
 ||campingdebarf.com^
+||campingfachmann.de^
 ||campinghiking.shop^
 ||campingimharz.de^
 ||campinglagea.com^
@@ -5513,6 +5518,7 @@
 ||campingplatze-de.com^
 ||campingplatzede.com^
 ||campingpromo.store^
+||campingschulze.de^
 ||campingstuhleshop.com^
 ||campingsverkauf.com^
 ||campingtools.shop^
@@ -6090,6 +6096,7 @@
 ||chatgpt-investment.de^
 ||chatlyai.app^
 ||chatsingle.at^
+||chauffebois.store^
 ||chaussuressimple.com^
 ||chcdrcberts.shop^
 ||chcgkr.top^
@@ -6782,6 +6789,7 @@
 ||collectionbicycles.com^
 ||collectionhalloween.com^
 ||collectionlamp.com^
+||collectionsofbazaar.com^
 ||collectionsrue.com^
 ||collectioy.com^
 ||collectorsboutique.online^
@@ -8563,6 +8571,7 @@
 ||dhocco.shop^
 ||dhomnis.com^
 ||dhrys.com^
+||dhsfghjs.shop^
 ||diabetesdrugs.store^
 ||diabohr-tech.de^
 ||Diadoraosterreich.com^
@@ -9236,6 +9245,7 @@
 ||dreurvip.com^
 ||drewcatfood.shop^
 ||drewhouse.co.za^
+||drewnookragle.pl^
 ||drexmanr.com^
 ||dreyer-confistore.com^
 ||drezia.com^
@@ -9688,6 +9698,7 @@
 ||edcosale.com^
 ||edebrennholzedgar.com^
 ||edeka24de.com^
+||edeldrink.com^
 ||edelina.de^
 ||edelitedrugs.com^
 ||edeljoy.com^
@@ -10435,6 +10446,7 @@
 ||eradkraft.com^
 ||eradkultur.com^
 ||eradobox.com^
+||eradotools.com^
 ||eradprofi.com^
 ||erainvest.net^
 ||erasterry.com^
@@ -10679,6 +10691,7 @@
 ||eu.revolutienrace.com^
 ||eu.stanlaystore.com^
 ||eu.stanlyss1913.com^
+||eu.zooplusclub.com^
 ||eubiofficial.com^
 ||eubooks.shop^
 ||euchcte.top^
@@ -11679,6 +11692,7 @@
 ||feuerhake-inso.com^
 ||feuerholz24.shop^
 ||feuerholzadler.de^
+||feuerschatzen.com^
 ||feuerundgrill.myshopify.com^
 ||feuerwehr-oberaussem.de^
 ||feuerwehr-vehlen.de^
@@ -11985,6 +11999,7 @@
 ||fishyflow.com^
 ||fisiotletaline.com^
 ||fisiu24-spielwaren.de^
+||fisslernederland.com^
 ||fisswulf.com^
 ||fit-culture.de^
 ||fit-perfect.de^
@@ -12639,6 +12654,7 @@
 ||frindsoftea.com^
 ||frischdirekt.shop^
 ||frischehaut.com^
+||frischemund.com^
 ||frischmarktpro.de^
 ||frischundklar.de^
 ||friseur-schuberts.de^
@@ -13245,6 +13261,7 @@
 ||gartenkings.de^
 ||gartenkraft-de.com^
 ||gartenkreuzfahrt.de^
+||gartenkueb.com^
 ||gartenladende.com^
 ||gartenlandschaftladen.com^
 ||gartenliebe.gabinsafbiz.shop^
@@ -13336,6 +13353,7 @@
 ||gautormainz.de^
 ||gavex.online^
 ||gawude.shop^
+||gaxzurneqivo.online^
 ||gaymarket.at^
 ||gbachtgmbh.com^
 ||gbhxe.site^
@@ -13594,6 +13612,7 @@
 ||get-baseballstore.com^
 ||get-coolizicoolzy.store^
 ||get-curaball.com^
+||get-derila-ergo.com^
 ||get-digitol.shop^
 ||get-epicooler.com^
 ||get-fizzclean.com^
@@ -13982,6 +14001,7 @@
 ||gluecks-stern.de^
 ||gluecksraupe.shop^
 ||glueex.com^
+||gluehbirnebillig.at^
 ||glumentrol.com^
 ||glurvextopin-at.at^
 ||glurvextopin-gb.com^
@@ -14640,6 +14660,7 @@
 ||gurupek.com^
 ||gurupy.com^
 ||gustamoda.se^
+||gustavrichter.com^
 ||gustly.xyz^
 ||gustorium.top^
 ||gut-alpen.de^
@@ -15408,6 +15429,7 @@
 ||heiztrends.de^
 ||heizundhaushalt.shop^
 ||heizung-deutschland.org^
+||heizungaz.com^
 ||heizungazug.de^
 ||heizungersatzteile.com^
 ||heizungfachhandel.com^
@@ -15886,6 +15908,7 @@
 ||hoganaustria.at^
 ||hoganwien.at^
 ||hogarmelviana.shop^
+||hogarvenloria.shop^
 ||hoggertysmusic.shop^
 ||hogl-es.com^
 ||hoglpolska.com^
@@ -17028,6 +17051,7 @@
 ||innovativeseason.com^
 ||innox.at^
 ||innsbruckapotheke24.com^
+||innsbruckmode.com^
 ||innumerablen.com^
 ||innviirtler-oronio.shop^
 ||ino-vade.de^
@@ -18458,6 +18482,7 @@
 ||kellerwirtschaft.at^
 ||kellgy.com^
 ||kelliekrich.com^
+||kellnhoferholz.com^
 ||kellorra.com^
 ||kellybridgetann.com^
 ||kellylylh.com^
@@ -19022,6 +19047,7 @@
 ||kobaltoutlet.com^
 ||kobe-voitore.com^
 ||kobenhavnworld.com^
+||kobkebrennholz.com^
 ||kobsarwelpen.de^
 ||koch-handel24.de^
 ||koch-krafto.shop^
@@ -19204,6 +19230,7 @@
 ||kraussmedien.de^
 ||krauternobst.com^
 ||kraviso.com^
+||kravqilzemuno.shop^
 ||krawattenstore.de^
 ||krayadravyad.shop^
 ||krazestore.com^
@@ -19375,6 +19402,7 @@
 ||kumicup.com^
 ||kumitzborgo.shop^
 ||kundegeschaft.de^
+||kundendienst.live^
 ||kundendienstexperte.at^
 ||kundendienstgeraete.at^
 ||kundenservice-flatex.at^
@@ -19805,6 +19833,7 @@
 ||layssard.com^
 ||lazagift.com^
 ||lazahot.com^
+||lazrwebusa.com^
 ||lazvik.de^
 ||lazyslaw.com^
 ||lbccnet.com^
@@ -19981,6 +20010,7 @@
 ||leikauf-training.de^
 ||leine-photovoltaik.com^
 ||leinerei.shop^
+||leinoelkraeuteroelessig.shop^
 ||leinwandbilderxxl.shop^
 ||leipold-modehaus.de^
 ||leipziger-spielwaren.com^
@@ -21341,6 +21371,7 @@
 ||maisonverkauf.com^
 ||maissner.de^
 ||maitrephilippede.shop^
+||majak-auriorum.cfd^
 ||majaruandreea.com^
 ||majentos.com^
 ||majeosterreich.com^
@@ -22616,6 +22647,7 @@
 ||mintchop.com^
 ||mintechh.com^
 ||minteech.com^
+||mintguard.co.uk^
 ||minusis.com^
 ||minworlds.com^
 ||minymode.shop^
@@ -23707,6 +23739,7 @@
 ||myriam-david.com^
 ||myriship.top^
 ||mysalac-market.com^
+||mysawa.de^
 ||myschmidts.shop^
 ||mysecondeor.shop^
 ||mysellshop.site^
@@ -24834,6 +24867,7 @@
 ||nutboat.co.uk^
 ||nutralinei.com^
 ||nutricartdirect.com^
+||nutrifoodmaker.com^
 ||nutrimcaps.com^
 ||nuttytoolpart.com^
 ||nuubu-store.com^
@@ -27876,6 +27910,7 @@
 ||profikueche.com^
 ||profile-residential.com^
 ||profiofen.com^
+||profipdf.com^
 ||profiraeder.de^
 ||profiredner.at^
 ||profiservice-24.info^
@@ -28517,6 +28552,7 @@
 ||radteil.de^
 ||radteile.com^
 ||radteiledeal.com^
+||radteileshop.de^
 ||radteilewahl.com^
 ||radtke-reifen.com^
 ||radtourmitthule.de^
@@ -30495,6 +30531,7 @@
 ||saringa.de^
 ||saritapiotrowski.com^
 ||sarl-castelmag.com^
+||sarl-vert-moto-service.com^
 ||sarlcresmar.com^
 ||saroni-handel.de^
 ||sarreidfurniture.com^
@@ -30813,6 +30850,7 @@
 ||schreinerei-michl.de^
 ||schreyer-ra.de^
 ||schroder-dusseldorf.de^
+||schubert-kanzlei.de^
 ||schubert-reifen.com^
 ||schuberthonlines.shop^
 ||schuh-prada.com^
@@ -31266,6 +31304,7 @@
 ||sfraldruko.at^
 ||sfswimheaven.com^
 ||sfzev.de^
+||sgaonkd.com^
 ||sgginvest.com^
 ||sgpill.com^
 ||sgregoriou.shop^
@@ -34858,6 +34897,7 @@
 ||thermomix-restposten.de^
 ||thermomix-vorwerk-tm7.de^
 ||thermopain.com^
+||thermos-deutsch.de^
 ||thermoscup-shop.com^
 ||thermoshapers.de^
 ||thermosline.com^
@@ -35774,6 +35814,7 @@
 ||trailertour.com^
 ||trailrunne.com^
 ||trailrunningsale.com^
+||trailstiefelhof.shop^
 ||trailsupplypro.com^
 ||trainhause.com^
 ||trainingboxsales.com^
@@ -37603,6 +37644,7 @@
 ||vitaglp.com^
 ||vital-gourmato.shop^
 ||vital-vibe.com^
+||vitalbitters.de^
 ||vitaldelikatesse.com^
 ||vitalehomede.shop^
 ||vitalgesund.at^
@@ -38318,6 +38360,7 @@
 ||wearfelity.de^
 ||wearfondyouw.com^
 ||weargiesswein.shop^
+||wearlee.com^
 ||wearmountainsports.com^
 ||wearnwatt.de^
 ||wearowner.com^
