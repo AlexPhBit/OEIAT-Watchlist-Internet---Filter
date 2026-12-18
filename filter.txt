@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-17T05:02:36.445488+00:00
+! Generated: 2026-12-18T22:51:17.747298+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -3422,6 +3422,7 @@
 ||belmontr.com^
 ||belna.de^
 ||belogistik.de^
+||beloras.de^
 ||belouu.de^
 ||belowbench.net^
 ||belqasimnajat.com^
@@ -10114,6 +10115,7 @@
 ||eleventhi.com^
 ||elevista.de^
 ||elevitestyles.com^
+||elevorlabs.org^
 ||elfashionsale.com^
 ||elfbarsvape.com^
 ||elfenhozo.shop^
@@ -10270,6 +10272,7 @@
 ||emmafrey.ch^
 ||emmagowns.com^
 ||emmaheute.de^
+||emmaitemsztf.shop^
 ||emmajpotts.com^
 ||emmalipp.com^
 ||emmalove.de^
@@ -13340,6 +13343,7 @@
 ||gartenmoebelwelt.com^
 ||gartenmotorgerate.com^
 ||gartenmueller.shop^
+||gartenneu.com^
 ||gartenobstshop.com^
 ||gartenort.de^
 ||gartenova.com^
@@ -15585,6 +15589,7 @@
 ||helsnest.com^
 ||helunes.com^
 ||helvano.ch^
+||helvano.co^
 ||helvaron.shop^
 ||helvetia-glanz.com^
 ||helveticore.capital^
@@ -19647,6 +19652,7 @@
 ||lafirkin.com^
 ||lafkiralya.com^
 ||lafolie88.myshopify.com^
+||lafoliedudiddl.myshopify.com^
 ||lafrican.top^
 ||lafsev.myshopify.com^
 ||lagalanade.shop^
@@ -22269,6 +22275,7 @@
 ||meintechmarkt.com^
 ||meintechnik.de^
 ||meintherapiedecken.de^
+||meintitanox.com^
 ||meinwarenhaus.com^
 ||meirne-bank99-at.site^
 ||meishops.top^
@@ -26105,6 +26112,7 @@
 ||osterreichschuheshop.com^
 ||osterreichschuheshops.com^
 ||ostiair.xyz^
+||ostseebaumhaushotel.de-schleswig-holstein.de^
 ||ostyro.myshopify.com^
 ||osuparva.com^
 ||osuraring.com^
@@ -30855,6 +30863,7 @@
 ||schleifenpolieren.com^
 ||schleifmuehlgasse.at^
 ||schleiftrenntechnik.com^
+||schleswigholstein.org^
 ||schloss-pichler.at^
 ||schloss-rheingau.com^
 ||schloss.pavlik24.at^
@@ -30991,6 +31000,7 @@
 ||schreyer-ra.de^
 ||schroder-dusseldorf.de^
 ||schubert-kanzlei.de^
+||schubert-rechtsberatung.de^
 ||schubert-reifen.com^
 ||schuberthonlines.shop^
 ||schuh-prada.com^
@@ -33148,6 +33158,7 @@
 ||squarespaceshop.com^
 ||squeezetoys.de^
 ||squidcow.com^
+||squishme.de^
 ||squraei.com^
 ||sratimd.com^
 ||src-allgaeu.de^
@@ -33390,6 +33401,7 @@
 ||stiefelvia.com^
 ||stierlines.com^
 ||stiff.garageoven.xyz^
+||stig-international.com^
 ||stihlg.com^
 ||stijn-outlet.com^
 ||stikersik.com^
@@ -36584,6 +36596,7 @@
 ||underarmourosterreich.com^
 ||underarmours-hrvatska.com^
 ||underflowerca.com^
+||underklan.com^
 ||underwearbjornborg.com^
 ||undiesnew.com^
 ||undiesshopus.com^
