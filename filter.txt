@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-18T22:51:17.747298+00:00
+! Generated: 2026-12-19T07:20:45.996747+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -2340,6 +2340,7 @@
 ||aurelia-boutique.de^
 ||aureliawien.com^
 ||aureliohandicrafts.shop^
+||aurelius-consulting.net^
 ||aureliustrust.uk^
 ||aurelllc.com^
 ||aurevo-fashion.com^
@@ -3034,6 +3035,7 @@
 ||bassthompson.com^
 ||bastelschachtel.shop^
 ||bastelschachtol.shop^
+||bastelstrom.shop^
 ||basternf.com^
 ||baswad.com^
 ||batchof.com^
@@ -3136,6 +3138,7 @@
 ||bauundgarten.com^
 ||bauwagen-vermietungs-service-gmbh.de^
 ||bauwerkhaus.com^
+||bauwerkstoff.com^
 ||bauwerkzeugmeister.com^
 ||bauzentrum-deutschland24.de^
 ||bavaria-rechtundberatung.com^
@@ -13663,6 +13666,7 @@
 ||gesunde-lebensweise.com^
 ||gesundefamiliehaustiere.de^
 ||gesunderrasen.com^
+||gesundes-geschenk.at^
 ||gesundes-investment.nl^
 ||gesundheit-md.de^
 ||gesundheit-wohlbefinden.com^
@@ -18933,6 +18937,7 @@
 ||klangatem.com^
 ||klangfluss.com^
 ||klanghimmel.com^
+||klangleiste.com^
 ||klangmosaik.com^
 ||klangplan.net^
 ||klangvoll-events.at^
@@ -22933,6 +22938,7 @@
 ||mnsjmwyt.shop^
 ||mnsnyavp.shop^
 ||mnswellness.com^
+||moalten.com^
 ||moanaforyoudiscount.shop^
 ||moaracafe.com^
 ||moaress.top^
@@ -26163,6 +26169,7 @@
 ||ottopxi.cc^
 ||ottoramed.com^
 ||ottoversand-at.com^
+||ottoversandhaus.com^
 ||ottowhale.com^
 ||ottoxa.com^
 ||ottoxaus.net^
@@ -31458,6 +31465,7 @@
 ||sfzev.de^
 ||sgaonkd.com^
 ||sgelectrics.de^
+||sgelectrics24.com^
 ||sgginvest.com^
 ||sgmaxda.com^
 ||sgpill.com^
@@ -31738,6 +31746,7 @@
 ||shop3411.redseaofsound.org^
 ||shop4.onlinesale2022.ru^
 ||shop4at.com^
+||shop4tesladiscounts.com^
 ||shop4tisla.com^
 ||shop5.onlinesale2022.ru^
 ||shop54002.carlsplace.org^
@@ -36196,6 +36205,7 @@
 ||trocador.at^
 ||trodiscoont.shop^
 ||troiphveilla.de^
+||trokacostruzionisrl.it^
 ||tronicaltune.net^
 ||tronics-schlussverkauf.com^
 ||tropical-rain-forest.net^
@@ -38338,6 +38348,7 @@
 ||walterigorr.com^
 ||walterkern.shop^
 ||waltermann-fashion.de^
+||walterunline.com^
 ||waltforsale.com^
 ||walthermode.com^
 ||wandadshop.com^
