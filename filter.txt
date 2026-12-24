@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-23T05:24:04.275305+00:00
+! Generated: 2026-12-24T01:32:46.274662+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -1067,6 +1067,7 @@
 ||alpenhoch.com^
 ||alpenholz.shop^
 ||alpenkindmode.com^
+||alpenkraft1.com^
 ||alpenlinie.at^
 ||alpenmode.com^
 ||alpennord.de^
@@ -8057,6 +8058,7 @@
 ||dealslakeside.com^
 ||dealsonfire.shop^
 ||dealsrugby.com^
+||dealsscan.bhutmurr.shop^
 ||dealstennis.com^
 ||dealsundies.com^
 ||dealswimzone.com^
@@ -8519,6 +8521,7 @@
 ||detsnk.com^
 ||detson.de^
 ||detsound.com^
+||detter-forst.com^
 ||deu.grandado.com^
 ||deugears.shop^
 ||deumoda.com^
@@ -10113,6 +10116,7 @@
 ||elektronikgeschaft.com^
 ||elektroniknavigatio.com^
 ||elektronikrabatt.com^
+||elektronikschnellenberger.de^
 ||elektronische-strasse.com^
 ||elektronlinestore.com^
 ||elektroschanze.com^
@@ -10430,6 +10434,8 @@
 ||enlargeu.com^
 ||enlightenera.ltd^
 ||enlightenw.com^
+||ennsbrunn-online.at^
+||ennsbrunn24.at^
 ||enormous.shop^
 ||enoughstuff.at^
 ||enoughtly.com^
@@ -11900,6 +11906,7 @@
 ||finanzaufsichtsbehoerde.com^
 ||finanzen.075756.net^
 ||finanzonline-3.cc^
+||finanzonline-bmf-gv.st^
 ||finanzonline-bmfgv.cc^
 ||finanzonline-gvbmfgv.info^
 ||finanzonline-portal4.net^
@@ -12619,6 +12626,7 @@
 ||frauenleinen.de^
 ||frauke-nails.com^
 ||fraukerodrian.com^
+||fravio.net^
 ||frax-global.com^
 ||frbimbaw.com^
 ||frcomposants.com^
@@ -12670,6 +12678,7 @@
 ||freiluftdeck.de^
 ||freiluftkond.shop^
 ||freischlafen-de.myshopify.com^
+||freistilmode.de^
 ||freitag-osterreich.com^
 ||freitag-taschen.com^
 ||freitagosterreich.at^
@@ -13725,6 +13734,7 @@
 ||get-klaudena.com^
 ||get-male-meds.net^
 ||get-mens-meds.com^
+||get-nervexa.com^
 ||get-purisaki.com^
 ||get-rc.to^
 ||get-teralin.site^
@@ -14905,6 +14915,10 @@
 ||haidyjameson.com^
 ||haifrisrr.com^
 ||hain-ferien.de^
+||hainring-online.de^
+||hainring.de^
+||hainring24.de^
+||hainringonline.de^
 ||haiolla.com^
 ||hair-oil.store^
 ||hairandbath.xyz^
@@ -15896,6 +15910,8 @@
 ||hirecker.com^
 ||hiremyparents.com^
 ||hirequestxpert-at.com^
+||hireventra.co^
+||hireventra.com^
 ||hirobikegmbh.de^
 ||hirsch-express.com^
 ||hirsefeltshop.com^
@@ -16076,6 +16092,7 @@
 ||holiday-fincas.com^
 ||holidaylightsonlineus.com^
 ||holidaypartner.co^
+||holidays.lathelyc.shop^
 ||holidayvilla-canaryislands.com^
 ||holiesy.com^
 ||holistavera.com^
@@ -17938,6 +17955,7 @@
 ||johnstonmurphyoutletwien.at^
 ||joimie.com^
 ||joinality.top^
+||jointhevibe.online^
 ||joinyourss.com^
 ||joinyous.com^
 ||joinyzzk.com^
@@ -22312,6 +22330,7 @@
 ||meinelbakonto.com^
 ||meinenamenskette.com^
 ||meinenaugenhelfen.com^
+||meinennsbrunn.at^
 ||meineogk.at^
 ||meinepflegeapotheke.de^
 ||meineprojektoren.com^
@@ -22322,6 +22341,7 @@
 ||meinfischor.shop^
 ||meingartenhimmel.de^
 ||meingeschaftss.com^
+||meinhainring.de^
 ||meinhaushaltsmarkt.com^
 ||meinherzschlag.shop^
 ||meinholzz.de^
@@ -24263,9 +24283,11 @@
 ||neroivr.com^
 ||nerooflow.com^
 ||nerveillegems.org^
+||nervexa.eu^
 ||nerz-gueckel-hno.de^
 ||nes-officiel.com^
 ||neshno.de^
+||nesko.shop^
 ||nespresso.at-7.perigord-retreats.com^
 ||nest0.shop^
 ||nestauralabglow.com^
@@ -27407,6 +27429,7 @@
 ||pirycloth.com^
 ||pismaprawne.com^
 ||pista.pk^
+||pistenlotse.eu^
 ||pit-stop-parts.shop^
 ||pit-vipershop.de^
 ||pitalesboheme.com^
@@ -29938,6 +29961,7 @@
 ||rollladenjalousie.com^
 ||rollladenplanet.de^
 ||rollsportshop.com^
+||rollweg.com^
 ||rolly-energie.at^
 ||rolvea.com^
 ||rolytradeoptions.com^
