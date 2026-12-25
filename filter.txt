@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-24T01:32:46.274662+00:00
+! Generated: 2026-12-25T15:44:07.039265+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -9982,6 +9982,7 @@
 ||elamriaa.com^
 ||elaniparis.de^
 ||elanova.eu^
+||elasticky.shop^
 ||elatrell.com^
 ||elbazalijamal.com^
 ||elbmarkt.com^
@@ -11815,6 +11816,7 @@
 ||fhl-autotrans.com^
 ||fhqdg.com^
 ||fhwtrciw.shop^
+||Finoa.ag^
 ||fiammshop.eu^
 ||fiat-global.com^
 ||fiat-transporter.at^
@@ -12169,7 +12171,6 @@
 ||fizik-eu.shop^
 ||fizotrade.net^
 ||fizzclean.com.de^
-||Finoa.ag^
 ||fj.backpack4u.shop^
 ||fj.glmbn.shop^
 ||fj.iigoto.shop^
@@ -12449,6 +12450,7 @@
 ||footwearshopmall.store^
 ||footwearsincere.com^
 ||foquee.com^
+||fortexs.com^
 ||foraard.com^
 ||forairtools.com^
 ||forbes.gpttrader.org^
@@ -12520,7 +12522,6 @@
 ||fortunefx.io^
 ||forwneedane.com^
 ||forzaclothing.shop^
-||fortexs.com^
 ||foshionbystrand.shop^
 ||foshionstore.com^
 ||fossilupra.com^
@@ -13450,6 +13451,7 @@
 ||gastrade.company^
 ||gastro-express.at^
 ||gastro-max-profi.com^
+||gastroausrustung.com^
 ||gastrobedarfmarkt.com^
 ||gastrodeals24de.shop^
 ||gastronomiebedarf24.com^
@@ -34783,6 +34785,7 @@
 ||temporaryu.com^
 ||temptlife.com^
 ||temude.com^
+||tensor.ag^
 ||ten-estate.com^
 ||tencap.herate.shop^
 ||tenddaily.com^
@@ -34813,7 +34816,6 @@
 ||tensiostore.com^
 ||tentcold.com^
 ||tentssaleshop.com^
-||tensor.ag^
 ||tepffd.com^
 ||teppichdeko.com^
 ||teppichhauswohl.shop^
