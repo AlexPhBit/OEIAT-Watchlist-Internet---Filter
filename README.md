@@ -5,7 +5,7 @@ Die Daten werden aus dem CSV-File der Liste übernommen: https://www.watchlist-i
 
 Link zur Filterliste für AdGuard-Home oder Pi-hole
 ```
-https://raw.githubusercontent.com/AlexPhBit/OEIAT-Watchlist-Internet---Filter/refs/heads/main/filter.txt
+https://raw.githubusercontent.com/AlexPhBit/OEIAT-Watchlist-Internet---Filter/main/filter.txt
 ```
 
 ## Haftungsausschluss
