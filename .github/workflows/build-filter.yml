@@ -5,36 +5,36 @@ permissions:
 
 on:
   schedule:
-    - cron: '15 3,15 * * *'   # UTC, also 04:15 und 16:15 Uhr (Sommerzeit: 05:15 und 17:15)
+    - cron: '15 3,15 * * *'   # UTC, entspricht 04:15 und 16:15 Uhr MEZ (05:15 und 17:15 Uhr MESZ)
   workflow_dispatch:
     inputs:
-      erzwingen:              # NEU: Häkchen bei "Run workflow", gibt --erzwingen an convert.py weiter
+      erzwingen:              # Häkchen bei "Run workflow", gibt --erzwingen an convert.py weiter
         description: 'Auch eine stark geschrumpfte Liste übernehmen'
         type: boolean
         default: false
 
-# NEU: nie zwei Läufe gleichzeitig
+# Nie zwei Läufe gleichzeitig
 concurrency:
   group: build-filter
 
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5        # NEU: ein hängender Lauf endet nach 5 Minuten statt nach 6 Stunden
+    timeout-minutes: 5        # Bricht hängende Läufe nach 5 Minuten ab (Standard: 6 Stunden)
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v7   # NEU: aktuelle Version (vorher v5)
+        uses: actions/checkout@v7
 
       - name: Download CSV
-        id: download          # NEU: damit die nächsten Schritte wissen, ob der Download geklappt hat
+        id: download          # Die folgenden Schritte fragen darüber ab, ob der Download geklappt hat
         run: |
           URL="https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/"
 
           echo "Lade Watchlist CSV mit OEIAT-Filter-Bot herunter..."
 
-          # NEU: "|| HTTP_CODE=..." am Ende, damit auch ein Netzfehler eine klare Meldung gibt
-          # NEU: --max-time 60 statt 120, damit alle 3 Versuche in die 5 Minuten passen
+          # "|| HTTP_CODE=..." am Ende sorgt auch bei einem Netzfehler für eine klare Meldung
+          # --max-time 60, damit alle 3 Versuche in das Zeitlimit von 5 Minuten passen
           HTTP_CODE=$(curl -sSL \
             --retry 2 \
             --retry-delay 5 \
@@ -43,7 +43,7 @@ jobs:
             -H "Accept: text/csv,application/csv,text/plain,*/*" \
             -H "Accept-Language: de-AT,de;q=0.9,en;q=0.8" \
             -H "Cache-Control: no-cache" \
-            -A "Mozilla/5.0 (X11; Ubuntu; Linux x86_64) Gecko/20100101 Firefox" \
+            -A "OEIAT-Filter-Bot/1.0 (+https://github.com/AlexPhBit/OEIAT-Watchlist-Internet---Filter)" \
             -D data.headers \
             -o data.csv.tmp \
             -w "%{http_code}" \
@@ -52,14 +52,13 @@ jobs:
           echo "HTTP-Status: $HTTP_CODE"
 
           if [ "$HTTP_CODE" != "200" ]; then
-            # NEU: Bei einer Sperre (403) gibt es nur eine gelbe Warnung, solange die Liste höchstens 7 Tage alt ist
-            STAND=$(sed -n 's/^! Generated: //p' filter.txt | head -n 1)
-            ALTER=$(( ($(date +%s) - $(date -d "$STAND" +%s)) / 86400 ))
+            # Bei einer Sperre (403) nur warnen und mit dem Ersatz weitermachen, alles andere ist ein Fehler
             ART=error; ENDE=1
-            if [ "$HTTP_CODE" = "403" ] && [ "$ALTER" -le 7 ]; then
+            if [ "$HTTP_CODE" = "403" ]; then
               ART=warning; ENDE=0
+              echo "gesperrt=true" >> "$GITHUB_OUTPUT"
             fi
-            echo "::$ART::Download fehlgeschlagen (HTTP $HTTP_CODE), filter.txt bleibt unverändert (letzte Änderung vor $ALTER Tagen)"
+            echo "::$ART::Download fehlgeschlagen (HTTP $HTTP_CODE)"
             echo "Antwort-Header (cf-ray / cf-mitigated brauchen die Betreiber fuer eine Freigabe):"
             grep -iE '^(HTTP/|server:|date:|content-type:|cf-ray:|cf-mitigated:)' data.headers | tr -d '\r' || true
             head -c 500 data.csv.tmp || true
@@ -82,14 +81,43 @@ jobs:
           echo "Download erfolgreich."
           echo "Dateigröße:"
           wc -c data.csv
-          echo "ok=true" >> "$GITHUB_OUTPUT"   # NEU
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      # Ist der Bot gesperrt, kommt die CSV aus der öffentlichen Kopie im Repo von nice42q.
+      # Dieser Schritt ist optional: Ohne ihn bleibt die filter.txt bei einer Sperre unverändert.
+      - name: Ersatz bei Sperre
+        id: ersatz
+        if: steps.download.outputs.gesperrt == 'true'
+        run: |
+          KOPIE="$RUNNER_TEMP/kopie"
+          git clone -q --depth 5 https://github.com/nice42q/watchlist-internet.git "$KOPIE"
+
+          # Stand der Kopie und der filter.txt (Sekunden seit 1970)
+          NEU=$(git -C "$KOPIE" log -1 --format=%ct -- debug/watchlist.csv)
+          ALT=$(date -d "$(sed -n 's/^! Generated: //p' filter.txt | head -n 1)" +%s)
+          echo "Stand der Kopie: $(date -u -d "@${NEU:-0}"), Stand der filter.txt: $(date -u -d "@$ALT")"
+
+          # Nur eine neuere Kopie übernehmen, sonst gingen die neuesten Einträge wieder verloren
+          if [ "${NEU:-0}" -gt "$ALT" ]; then
+            cp "$KOPIE/debug/watchlist.csv" data.csv
+            echo "::notice::CSV-Kopie von nice42q verwendet"
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Seit über 7 Tagen nichts Neues: Lauf als fehlgeschlagen markieren, damit es auffällt
+          if [ $(( $(date +%s) - ALT )) -gt $(( 7 * 86400 )) ]; then
+            echo "::error::Download gesperrt, und die Kopie ist nicht neuer als die filter.txt (älter als 7 Tage)"
+            exit 1
+          fi
+          echo "Die Kopie ist nicht neuer, filter.txt bleibt unverändert"
 
       - name: Convert to filter.txt
-        if: steps.download.outputs.ok == 'true'   # NEU
+        if: steps.download.outputs.ok == 'true' || steps.ersatz.outputs.ok == 'true'
         run: python3 convert.py ${{ inputs.erzwingen && '--erzwingen' || '' }}
 
       - name: Update & Push
-        if: steps.download.outputs.ok == 'true'   # NEU
+        if: steps.download.outputs.ok == 'true' || steps.ersatz.outputs.ok == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -102,8 +130,8 @@ jobs:
             exit 0
           fi
 
-          # NEU: Nachricht im selben Format wie bei deinem Mac-Tool
+          # Commit-Nachricht: Update filter (<Zeit in UTC>) <Anzahl> Domains
           git commit -m "Update filter ($(date -u +%Y-%m-%dT%H:%M:%SZ)) $(grep -c '^||' filter.txt) Domains"
 
-          git pull --rebase --autostash origin main   # NEU: --autostash, falls einmal eine data.csv im Repo liegt
+          git pull --rebase --autostash origin main   # --autostash, falls eine data.csv im Repo liegt
           git push origin main
