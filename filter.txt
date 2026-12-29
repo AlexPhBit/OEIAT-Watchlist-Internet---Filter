@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-25T15:44:07.039265+00:00
+! Generated: 2026-12-29T08:42:05.220103+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -1176,6 +1176,7 @@
 ||alvexo-data.com^
 ||alwaysstars.com^
 ||alyatransports.com^
+||alysstimber.eu.cc^
 ||alzeria.com^
 ||am-arbeitsmodo.shop^
 ||amadeoh.at^
@@ -1221,6 +1222,7 @@
 ||ambian.top^
 ||ambianna-direkt.com^
 ||ambianna-direkt.de^
+||ambientehaus.com^
 ||ambileds.de^
 ||ambioza.de^
 ||ambitbio.com^
@@ -2404,6 +2406,7 @@
 ||auto-fidan.com^
 ||auto-gear-hub.shop^
 ||auto-handel.org^
+||auto-kaution.de^
 ||auto-moll.at^
 ||auto-partshome.com^
 ||autobahn88shop.com^
@@ -4450,6 +4453,7 @@
 ||bluetyt.com^
 ||bluibybunzl.com^
 ||blum-film.de^
+||blumchemie.com^
 ||blumen-pro.de^
 ||blumen-steu.com^
 ||blumen365.at^
@@ -4941,6 +4945,7 @@
 ||brethrrenj.com^
 ||bretttackle.space^
 ||breuer-boutique.de^
+||breuer-fashion.de^
 ||breuer-reifenhandel.shop^
 ||breuermode.de^
 ||breuning-modehaus.com^
@@ -5578,6 +5583,7 @@
 ||campingzubehorhub.com^
 ||campkit-saleshop.com^
 ||campkitsaleshop.com^
+||campmodekranzideen.com^
 ||camponsale.store^
 ||campslingshot.com^
 ||campstan.com^
@@ -6084,6 +6090,7 @@
 ||chair.vasewc.life^
 ||chaircoveroffer.com^
 ||chakraguys.com^
+||chaletwelt.com^
 ||challinc.com^
 ||chalsies.de^
 ||chamberm.com^
@@ -6216,6 +6223,7 @@
 ||cheshep.com^
 ||cheshishop.com^
 ||chestermarden.com^
+||chestnutperch.media^
 ||cheyenneapostolic.com^
 ||chez-dame-naturlo.shop^
 ||chfloordirekt.shop^
@@ -10436,6 +10444,7 @@
 ||enlightenera.ltd^
 ||enlightenw.com^
 ||ennsbrunn-online.at^
+||ennsbrunn.at^
 ||ennsbrunn24.at^
 ||enormous.shop^
 ||enoughstuff.at^
@@ -10757,6 +10766,7 @@
 ||eu-inshoefa.com^
 ||eu-med-mart.com^
 ||eu-meds.online^
+||eu-nylora.rest^
 ||eu-segway.com^
 ||eu-sezane.com^
 ||eu-tonies.com^
@@ -10874,6 +10884,7 @@
 ||europharmsonline.com^
 ||europharmx.com^
 ||europillsonline.com^
+||eurorest.net^
 ||euroshopping.store^
 ||eurosportaccde.shop^
 ||eurotone.shop^
@@ -15653,6 +15664,7 @@
 ||helvetus.ch^
 ||helvetus.com^
 ||helvetus.de^
+||helvia-shop.com^
 ||hema-tech.de^
 ||hemia.shop^
 ||hemmanord.com^
@@ -16409,6 +16421,7 @@
 ||horsts.shop^
 ||horstseefeld.de^
 ||horstz.shop^
+||hortapalo.com^
 ||hortensies.com^
 ||hortihaven.net^
 ||hortmann-gesetz.de^
@@ -17974,6 +17987,7 @@
 ||jokorina.shop^
 ||jolamsneaker.com^
 ||joliannd.com^
+||joliecloth.com^
 ||joliemoiwear.com^
 ||jolkins.de^
 ||jolly-woofers.de^
@@ -19113,6 +19127,7 @@
 ||klm-personal.net^
 ||kloess-dental.shop^
 ||klonl.shop^
+||klopfteufel.shop^
 ||klots.shop^
 ||klotz-reifen.com^
 ||kloud-shop.com^
@@ -19532,6 +19547,7 @@
 ||kudurun.com^
 ||kue-arbeit.at^
 ||kuebelgarten.de^
+||kuebelwelt.com^
 ||kuecheandmore.de^
 ||kuechen-point24.com^
 ||kuechenblume.net^
@@ -19871,6 +19887,7 @@
 ||largefurnituresell.com^
 ||largeshopnew.com^
 ||largeshoppro.com^
+||lariven.co.uk^
 ||larorodecor.com^
 ||larosawelpen.de^
 ||larosawelpenhaus.com^
@@ -21316,6 +21333,7 @@
 ||lux-autoreifen.shop^
 ||lux-clubx.za.com^
 ||lux-reifenversand.com^
+||luxarva.de^
 ||luxavita-berlin.de^
 ||luxcarspace.com^
 ||luxday.de^
@@ -21678,6 +21696,7 @@
 ||mancinimall.com^
 ||mancitytrikots.de^
 ||manclearance.com^
+||manda24.com^
 ||mandalaverkauf.shop^
 ||mandantus.de^
 ||mandashop.de^
@@ -23166,6 +23185,7 @@
 ||modelleundlandschaften.com^
 ||modellgleis.com^
 ||modellkeller.com^
+||modelllok.com^
 ||modellsupplystore.com^
 ||modellverkaufs.com^
 ||modellwelt24.com^
@@ -23661,7 +23681,6 @@
 ||mto-service.com^
 ||mtools-outlet.shop^
 ||mtquality.com^
-||mtr-legal.net^
 ||mtrekking.de^
 ||mu-muse.com^
 ||muallerglasat.com^
@@ -24898,6 +24917,7 @@
 ||norulesjustfun.de^
 ||norutonh.com^
 ||norvan.store^
+||norveta-outlet.com^
 ||norvielle.de^
 ||norwayhotel.net^
 ||norwiss.de^
@@ -26370,6 +26390,7 @@
 ||outdoorspetzl.com^
 ||outdoorsport-us.com^
 ||outdoorsretail.com^
+||outdoorstil.com^
 ||outdoorstorevip.shop^
 ||outdoorstudio1973.store^
 ||outdoorsusrealm.com^
@@ -27199,6 +27220,7 @@
 ||pflegeschonheit.com^
 ||pfonninprofis.shop^
 ||pforp.net^
+||pfotalia.de^
 ||pfotegws.com^
 ||pfotegws.de^
 ||pfoten-traum.com^
@@ -29064,6 +29086,7 @@
 ||rechtsanwalt-sirrenberg.de^
 ||rechtsanwalt-wiegmann.de^
 ||rechtsanwaltkramer.de^
+||rechtsbotschaft.de^
 ||rechtskontor-anger.de^
 ||rechtund-gesetz.com^
 ||reciprocalx.com^
@@ -29345,6 +29368,7 @@
 ||reiner-huettl.de^
 ||reinforcet.net^
 ||reings.store^
+||reinhard-hofegger.at^
 ||reinhard-kanzlei.de^
 ||reinhard-recht.de^
 ||reinhardorense.at^
@@ -31527,6 +31551,7 @@
 ||servicesdentaire.com^
 ||serviceseitz.de^
 ||servicesolutionshop.com^
+||servicevrbdat.com^
 ||servierenshop.com^
 ||sesiyes.top^
 ||sesselde.com^
@@ -32185,6 +32210,7 @@
 ||sikatechnologie.com^
 ||siko-handel.de^
 ||silameraviglia.it^
+||silbarkrift.com^
 ||silbergipfel.de^
 ||silberkrafto.shop^
 ||silberkrift.com^
@@ -36358,6 +36384,7 @@
 ||truevaluepro.com^
 ||trulann.com^
 ||truly3-unde57.cfd^
+||truly9-labore37.cfd^
 ||trumanschuhe.com^
 ||trumanschuhe.de^
 ||trumerholz-store.shop^
@@ -37437,6 +37464,7 @@
 ||vds-delivery.net^
 ||veauzd.com^
 ||vecticon.co^
+||vectometa.com^
 ||vedapant.com^
 ||vedcyeplta.top^
 ||veedelmaskenshop.de^
@@ -38991,6 +39019,7 @@
 ||westernhats.net^
 ||westex-handell.de^
 ||westfalenmeeris.de^
+||westfeldberlin.com^
 ||westfeldmode.de^
 ||westflethpassage.shop^
 ||westic-shop.de^
@@ -39534,6 +39563,7 @@
 ||woyuosn.com^
 ||wpm-studien.net^
 ||wpokr.store^
+||wpsg-experts.de^
 ||wpwelt-pelletsgmbh.de^
 ||wpyslr.com^
 ||wqnck.com^
@@ -39640,6 +39670,7 @@
 ||wxnlucky.com^
 ||wxvhdvud.shop^
 ||wynajemwroclaw.com^
+||wzcmmnxr.shop^
 ||wzdnymoc.shop^
 ||wzyzz.hillvieworganicfarm.com^
 ||x-clarity.com^
