@@ -1,0 +1,109 @@
+name: Build OEIAT-Watchlist-Internet - AdGuard Filter
+
+permissions:
+  contents: write
+
+on:
+  schedule:
+    - cron: '15 3,15 * * *'   # UTC, also 04:15 und 16:15 Uhr (Sommerzeit: 05:15 und 17:15)
+  workflow_dispatch:
+    inputs:
+      erzwingen:              # NEU: Häkchen bei "Run workflow", gibt --erzwingen an convert.py weiter
+        description: 'Auch eine stark geschrumpfte Liste übernehmen'
+        type: boolean
+        default: false
+
+# NEU: nie zwei Läufe gleichzeitig
+concurrency:
+  group: build-filter
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5        # NEU: ein hängender Lauf endet nach 5 Minuten statt nach 6 Stunden
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7   # NEU: aktuelle Version (vorher v5)
+
+      - name: Download CSV
+        id: download          # NEU: damit die nächsten Schritte wissen, ob der Download geklappt hat
+        run: |
+          URL="https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/"
+
+          echo "Lade Watchlist CSV mit OEIAT-Filter-Bot herunter..."
+
+          # NEU: "|| HTTP_CODE=..." am Ende, damit auch ein Netzfehler eine klare Meldung gibt
+          # NEU: --max-time 60 statt 120, damit alle 3 Versuche in die 5 Minuten passen
+          HTTP_CODE=$(curl -sSL \
+            --retry 2 \
+            --retry-delay 5 \
+            --connect-timeout 30 \
+            --max-time 60 \
+            -H "Accept: text/csv,application/csv,text/plain,*/*" \
+            -H "Accept-Language: de-AT,de;q=0.9,en;q=0.8" \
+            -H "Cache-Control: no-cache" \
+            -A "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0" \
+            -D data.headers \
+            -o data.csv.tmp \
+            -w "%{http_code}" \
+            "$URL") || HTTP_CODE="Netzfehler"
+
+          echo "HTTP-Status: $HTTP_CODE"
+
+          if [ "$HTTP_CODE" != "200" ]; then
+            # NEU: Bei einer Sperre (403) gibt es nur eine gelbe Warnung, solange die Liste höchstens 7 Tage alt ist
+            STAND=$(sed -n 's/^! Generated: //p' filter.txt | head -n 1)
+            ALTER=$(( ($(date +%s) - $(date -d "$STAND" +%s)) / 86400 ))
+            ART=error; ENDE=1
+            if [ "$HTTP_CODE" = "403" ] && [ "$ALTER" -le 7 ]; then
+              ART=warning; ENDE=0
+            fi
+            echo "::$ART::Download fehlgeschlagen (HTTP $HTTP_CODE), filter.txt bleibt unverändert (letzte Änderung vor $ALTER Tagen)"
+            echo "Antwort-Header (cf-ray / cf-mitigated brauchen die Betreiber fuer eine Freigabe):"
+            grep -iE '^(HTTP/|server:|date:|content-type:|cf-ray:|cf-mitigated:)' data.headers | tr -d '\r' || true
+            head -c 500 data.csv.tmp || true
+            exit $ENDE
+          fi
+
+          if [ ! -s data.csv.tmp ]; then
+            echo "::error::CSV-Datei ist leer."
+            exit 1
+          fi
+
+          if head -c 512 data.csv.tmp | grep -qiE '<!DOCTYPE html|<html'; then
+            echo "::error::HTML statt CSV erhalten."
+            head -c 500 data.csv.tmp
+            exit 1
+          fi
+
+          mv data.csv.tmp data.csv
+
+          echo "Download erfolgreich."
+          echo "Dateigröße:"
+          wc -c data.csv
+          echo "ok=true" >> "$GITHUB_OUTPUT"   # NEU
+
+      - name: Convert to filter.txt
+        if: steps.download.outputs.ok == 'true'   # NEU
+        run: python3 convert.py ${{ inputs.erzwingen && '--erzwingen' || '' }}
+
+      - name: Update & Push
+        if: steps.download.outputs.ok == 'true'   # NEU
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add filter.txt
+
+          # Nur committen, wenn sich die Datei geändert hat
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen"
+            exit 0
+          fi
+
+          # NEU: Nachricht im selben Format wie bei deinem Mac-Tool
+          git commit -m "Update filter ($(date -u +%Y-%m-%dT%H:%M:%SZ)) $(grep -c '^||' filter.txt) Domains"
+
+          git pull --rebase --autostash origin main   # NEU: --autostash, falls einmal eine data.csv im Repo liegt
+          git push origin main
