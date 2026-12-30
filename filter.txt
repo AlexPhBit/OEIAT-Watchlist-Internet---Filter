@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-29T08:42:05.220103+00:00
+! Generated: 2026-12-30T10:44:45.630556+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -30,7 +30,6 @@
 ||16zvtxdu.buzz^
 ||1713.coinsystem.su^
 ||1774.coinsystem.su^
-||18.130.4.87^
 ||19grims.com^
 ||1a-messerwerk.com^
 ||1amediation.at^
@@ -575,6 +574,7 @@
 ||affiliates.greenbitcoin.xyz^
 ||affirmfind.com^
 ||affordableuniquepro.shop^
+||affordlaw.net^
 ||afftik.shop^
 ||affusopaola.com^
 ||afisfahrrad.shop^
@@ -1564,6 +1564,7 @@
 ||antik-kunst-genuss.de^
 ||antik-world.com^
 ||antike-magie.de^
+||antiquarkauf.com^
 ||antissocialsocialclub.net^
 ||antmineroutlet.com^
 ||antminertech.com^
@@ -1581,6 +1582,7 @@
 ||anwalt-fink.net^
 ||anwalt-rieger.de^
 ||anwalt-sirrenberg.com^
+||anwaltinaktionoesterreich.com^
 ||anwaltskanzlei-brust.de^
 ||anwaltskanzlei-ganzer.de^
 ||anwaltskanzlei-kuder.de^
@@ -2421,6 +2423,7 @@
 ||autodichtung.com^
 ||autodriverama.com^
 ||autoexpertpartshop.com^
+||autogarten.store^
 ||autogearlabflow.com^
 ||autoglobalshipping.com^
 ||autohaus-ferkl.de^
@@ -2577,6 +2580,7 @@
 ||avendroka.com^
 ||avenes.at^
 ||avengeapollo.com^
+||avenloft.shop^
 ||avenly.de^
 ||avenwood.shop^
 ||averatomatm.com^
@@ -3733,6 +3737,7 @@
 ||bestkitchenwarede.com^
 ||bestknifeworld.com^
 ||bestknivescenter.com^
+||bestlearn.sifester.click^
 ||bestmaher.com^
 ||bestmarketplaces.site^
 ||bestmedicineservice.com^
@@ -4713,6 +4718,7 @@
 ||botivance.com^
 ||bottegarocchi.com^
 ||bottic.org^
+||botxgrok.com^
 ||botykeensleva.cz^
 ||botyloves.com^
 ||botytopoathletic.com^
@@ -4773,6 +4779,7 @@
 ||boyatatech.com^
 ||boydesklamp.de^
 ||boyishdenim.com^
+||boyostoys.store^
 ||boyshirtt.com^
 ||bozzer.de^
 ||bp-analytics.de^
@@ -4882,6 +4889,7 @@
 ||bremenzeig.com^
 ||bremer-boutique.de^
 ||bremer-reifen.com^
+||bremerholzkontor.com^
 ||bremets.lol^
 ||bremsen-onshop.com^
 ||bremsenonshop.com^
@@ -8725,6 +8733,7 @@
 ||dieselleriede.shop^
 ||dieselofficialsale.de^
 ||dieselosterreich.com^
+||dieselrohre.com^
 ||dieseoutletus.com^
 ||diespielwelt.de^
 ||diesprachpraxis.de^
@@ -9876,6 +9885,7 @@
 ||effiziente-taubenabwehr.at^
 ||effizienzkaufhaus.com^
 ||effortity.top^
+||efguzh.shop^
 ||efin-lening.com^
 ||efitious.top^
 ||efkin.xyz^
@@ -11197,6 +11207,7 @@
 ||fahrrad-handel.com^
 ||fahrrad-komponenten.com^
 ||fahrrad-moltisanti.com^
+||fahrrad-perfektes.de^
 ||fahrrad-sparwelt.de^
 ||fahrrad-station24.de^
 ||fahrrad-versand.com^
@@ -12948,6 +12959,7 @@
 ||furniturepersonality.com^
 ||furniturepet.com^
 ||furnitureprogressive.com^
+||furniturerus.store^
 ||furnitureserene.com^
 ||furnitureshopping.website^
 ||furnituresnug.com^
@@ -14223,6 +14235,7 @@
 ||goldbannerx.org^
 ||goldberghoutlet.at^
 ||goldblackde.shop^
+||goldbraun.com^
 ||goldcapital24.com^
 ||golden-goose.at^
 ||golden-outlet.de^
@@ -16110,6 +16123,7 @@
 ||holidayvilla-canaryislands.com^
 ||holiesy.com^
 ||holistavera.com^
+||holler-hof.com^
 ||hollister-co.at^
 ||hollister.com.de^
 ||hollisteronline-shop.at^
@@ -16552,6 +16566,7 @@
 ||housiofscotland.com^
 ||houssedefrence.com^
 ||houtnl.com^
+||hovamelton.com^
 ||hovko.store^
 ||hovu.shop^
 ||how2crypto.com^
@@ -16671,6 +16686,7 @@
 ||hunde-katzen.at^
 ||hundeakupunkteur.de^
 ||hundebedarfsale.com^
+||hundeboxrueck.com^
 ||hundekka-de.com^
 ||hundeladende.com^
 ||hundeliebling.at^
@@ -17162,6 +17178,7 @@
 ||influenzerstore.de^
 ||info-shop-online.com^
 ||info.kompressify.com^
+||infochecker.com^
 ||infodux.de^
 ||infoihr.shop^
 ||informheight.com^
@@ -19021,6 +19038,7 @@
 ||klanghimmel.com^
 ||klangleiste.com^
 ||klangmosaik.com^
+||klangpilot.com^
 ||klangplan.net^
 ||klangvoll-events.at^
 ||klar-haus.de^
@@ -19938,6 +19956,8 @@
 ||lasportivaworld.com^
 ||lassola.de^
 ||lassola.it^
+||lasta-app.com^
+||lasta.app^
 ||lastresortshipping.com^
 ||lasylife.top^
 ||latahalcom.shop^
@@ -22386,6 +22406,7 @@
 ||meintechmarkt.com^
 ||meintechnik.de^
 ||meintherapiedecken.de^
+||meintierwelt.com^
 ||meintitanox.com^
 ||meinwarenhaus.com^
 ||meirne-bank99-at.site^
@@ -24685,6 +24706,7 @@
 ||niko-energie.de^
 ||nikolakosanovic.com^
 ||nikonservicedresden.shop^
+||nikotinsalzshop.com^
 ||nikshops.top^
 ||nilakidstop.com^
 ||nilase.top^
@@ -27232,6 +27254,7 @@
 ||pfotenkomfort.com^
 ||pfotenkumpols.shop^
 ||pfotenlovo.shop^
+||pfotenraum.com^
 ||pfotentrend.com^
 ||pfotenzug.com^
 ||pftain.top^
@@ -28784,6 +28807,7 @@
 ||radbegeisterung.de^
 ||radbekleidung4u.com^
 ||raddaempferklinik.shop^
+||rade-market.com^
 ||radelhelden.com^
 ||rader-loewen.de^
 ||raderstore.de^
@@ -29515,6 +29539,7 @@
 ||reptileagent.at^
 ||reptiliensupply.de^
 ||repuhren.de^
+||reqaci.shop^
 ||rerems.com^
 ||reseachering.com^
 ||researchforc.com^
@@ -31096,6 +31121,7 @@
 ||schnellepaketzustellung.de^
 ||schnellhilfekredit.com^
 ||schnellkredits.com^
+||schnuffelnase.com^
 ||schnute.at^
 ||schober-reifenhandel.com^
 ||schockemohleonlinestore.shop^
@@ -32466,6 +32492,7 @@
 ||skyoivest.shop^
 ||skyolines.com^
 ||skypetmovin.com^
+||skyplanner24.com^
 ||skyquaddrone.com^
 ||skyrro.com^
 ||skysupp.com^
@@ -33246,6 +33273,7 @@
 ||sportyglobe.com^
 ||sportymenswear.com^
 ||sportyraiment.com^
+||sportzubehoerwelt.com^
 ||spotiifyprimesnova.ct.ws^
 ||spowo.at^
 ||sppulsar.shop^
@@ -33918,6 +33946,7 @@
 ||stussystoredeutschland.com^
 ||stussystoresdeutschland.de^
 ||stussywien.at^
+||stuttgart-meyer.com^
 ||stuttgart-mode.de^
 ||stuttgartboutique.com^
 ||stutzschuhe.de^
@@ -34049,6 +34078,7 @@
 ||suitsale.store^
 ||sukkulentenundtoepfe.com^
 ||sulaogo.com^
+||sularvic.com^
 ||suli-bau.at^
 ||sultrydelights.com^
 ||sumaiida.top^
@@ -36789,6 +36819,7 @@
 ||uniq-mediadigital.de^
 ||uniqdsn.com^
 ||uniqfautless.com^
+||uniqlo-austria.at^
 ||uniqlo-osterreich.at^
 ||uniqloaustria.at^
 ||uniqlosterreich.com^
@@ -37293,6 +37324,7 @@
 ||valentina-laurence.de^
 ||valentinalaurence.de^
 ||valepina.de^
+||valerievallotton.com^
 ||valerioverdi.co^
 ||valerixo.org^
 ||validcalling.pro^
@@ -38611,6 +38643,7 @@
 ||wassersportwert.com^
 ||wasserundheizung.com^
 ||wasserwelpen.de^
+||wassirkontor.com^
 ||wassono.myshopify.com^
 ||wastedumpg.com^
 ||wasuteo.com^
@@ -38858,6 +38891,7 @@
 ||weirdtribe.org^
 ||weis-reifenversand.shop^
 ||weissbt.com^
+||weissenfelsreisegepaeck.shop^
 ||weisseres-lacheln.at^
 ||weissformberlin.com^
 ||weissweinrabatt.de^
@@ -39486,6 +39520,7 @@
 ||woodoclock.de^
 ||woodonus.com^
 ||woodproberg.com^
+||woodvelt.com^
 ||woodycoo.shop^
 ||woodzsprada.de^
 ||woofgear.de^
@@ -39657,12 +39692,12 @@
 ||wwllan.com^
 ||wwmode.de^
 ||wwujiao2w.x.yupoo.com^
-||www.banking.narodnabanka.sk^
-||Www.heizoil24.net^
-||www.lynch-care.com^
-||www.telser-two.site^
-||www.trend-it.de^
-||www.tresorwacht.com^
+||banking.narodnabanka.sk^
+||heizoil24.net^
+||lynch-care.com^
+||telser-two.site^
+||trend-it.de^
+||tresorwacht.com^
 ||www2.everestrust.com^
 ||wwweleganceclothing.com^
 ||wwwvvvbbb.shop^
