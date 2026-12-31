@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-30T10:44:45.630556+00:00
+! Generated: 2026-12-31T10:53:29.021986+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -4908,6 +4908,7 @@
 ||brennholz-helden24.com^
 ||brennholz-hofmann.de^
 ||brennholz-konig.de^
+||brennholz-saeufferer-shop.de^
 ||brennholz-widmanngmbh.com^
 ||brennholz360.com^
 ||brennholzangebot.com^
@@ -5087,6 +5088,7 @@
 ||brownsona.com^
 ||brownspecialadvice.com^
 ||brownsshoefits.com^
+||browse-real-estate.com^
 ||brroe.com^
 ||brs-biogas.at^
 ||brtechi.com^
@@ -6008,6 +6010,7 @@
 ||cemarinef.shop^
 ||cembierzo.com^
 ||cementextool.com^
+||cemira.shop^
 ||cenatrix.com^
 ||cendura.de^
 ||cendurashop.com^
@@ -6164,6 +6167,7 @@
 ||chatgpt-dividende.de^
 ||chatgpt-investment.de^
 ||chatlyai.app^
+||chatmodel.ai^
 ||chatsingle.at^
 ||chauffebois.store^
 ||chaussuressimple.com^
@@ -7657,6 +7661,7 @@
 ||dacgnew.com^
 ||dach-hauser.at^
 ||dach-regin.de^
+||dachcamp.shop^
 ||dachdecker-otto.de^
 ||dachdeckerwien.com^
 ||dachfensterwartung.de^
@@ -8620,6 +8625,7 @@
 ||dexoraoutlet.com^
 ||dextuls.life^
 ||dexverse.info^
+||dexx.umxkiv.shop^
 ||dexxxlutz.shop^
 ||dezallade.com^
 ||dezcmoi.com^
@@ -15479,7 +15485,6 @@
 ||heimmehr.de^
 ||heimspeichern.com^
 ||heimundgartenmarkt.de^
-||heimvibe.com^
 ||heimwerk-meister.de^
 ||heimwerkende.de^
 ||heimwerkerbedarfshop.com^
@@ -17699,6 +17704,7 @@
 ||jacobs-handel24.de^
 ||jacobs-reifenversand.com^
 ||jacoobss.store^
+||jadrelzena.com^
 ||jaeger-insolvenz.de^
 ||jafar-france.fr^
 ||jaffe-rechtsanwaelte.de^
@@ -18296,6 +18302,7 @@
 ||kaijianga.com^
 ||kaikaiogilvy.com^
 ||kaimoro.de^
+||kainachtal.com^
 ||kaioland.com^
 ||kaioticket.de^
 ||kairosglobalmarketing.de^
@@ -19658,6 +19665,7 @@
 ||kuveer.com^
 ||kuwegumarkenweltde.shop^
 ||kuyruchukj.com^
+||kuzvdlc.com^
 ||kv-service.at^
 ||kvicco.com^
 ||kvp0fw-hi.myshopify.com^
@@ -23097,6 +23105,7 @@
 ||mobile-nautik.com^
 ||mobile-wellnessoase.de^
 ||mobile.visc.top^
+||mobileakku.com^
 ||mobilefusspflegerega.de^
 ||mobilephonelocator.net^
 ||mobilerheizungen.de^
@@ -27219,6 +27228,7 @@
 ||pfannendeck.de^
 ||pfeffersackundsuenhne.com^
 ||pfeiffer-reifenhandel.shop^
+||pfeifferundrohde.com^
 ||pfeilearmbruste.com^
 ||pfennenprofis.com^
 ||pferdedeckende.com^
@@ -27755,6 +27765,7 @@
 ||polstersofa.com^
 ||polsterzubehor.com^
 ||polwestos.at^
+||polygor.de^
 ||polymerd.com^
 ||polytic.top^
 ||pomando.com^
@@ -28435,6 +28446,7 @@
 ||pumpvibes.com^
 ||punbor.com^
 ||punchbaglite.com^
+||punchfitco.store^
 ||punctuak.com^
 ||pungpat.com^
 ||puniatory.top^
@@ -30431,6 +30443,7 @@
 ||saferx-md.com^
 ||safestcamping.com^
 ||safetoolzone.com^
+||safetyundwork.com^
 ||safir.com^
 ||safiraarabia.com^
 ||safretshop.com^
@@ -30881,6 +30894,7 @@
 ||sauconylaufschuhe.com^
 ||sauconyschuhe.de^
 ||sauconyshopuk.com^
+||saugerauto.com^
 ||saugprice.info^
 ||saultex.com^
 ||sauna4home.de^
@@ -31153,6 +31167,7 @@
 ||schraubenhub.de^
 ||schraubenpro.com^
 ||schraubenschlussel.com^
+||schrauberp.com^
 ||schraubheld24.de^
 ||schraubschmiede.de^
 ||schreiber-autoreifen.shop^
@@ -36332,6 +36347,7 @@
 ||tress-immo.com^
 ||treston24.de^
 ||tretornosterreich.com^
+||treubiss.shop^
 ||treuhand-gmbh.com^
 ||treuquell.de^
 ||trevorjewelry.shop^
@@ -36439,6 +36455,7 @@
 ||trustpharm7pills.com^
 ||trustuu.com^
 ||trusty-eu.com^
+||trustytime.me^
 ||trustytime888.io^
 ||truthaboutyem.com^
 ||truthgothor.shop^
