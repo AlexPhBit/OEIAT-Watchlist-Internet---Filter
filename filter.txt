@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - ÖIAT Watchlist Internet Filterlist
 ! Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zu ÖIAT Watchlist Internet. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-31T10:53:29.021986+00:00
+! Generated: 2027-01-01T11:03:13.580657+00:00
 ||01534.bitcoinasystem.su^
 ||02009.bitcoinasystem.su^
 ||02442.bitcoinasystem.su^
@@ -5776,6 +5776,7 @@
 ||carpcentro.shop^
 ||carpet-crafters.com^
 ||carpetusworld.com^
+||carpfishinggearshop.com^
 ||carpkorda.com^
 ||carportsonshop.com^
 ||carportssale.com^
